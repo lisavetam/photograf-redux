@@ -1,0 +1,51 @@
+/* Иконка корзины (фикс сверху справа) */
+.cart-fab {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 54px;
+  height: 54px;
+  border-radius: 999px;
+
+  background: rgba(255,255,255,0.85);
+  border: 1px solid rgba(0,0,0,0.12);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+
+  cursor: pointer;
+}
+
+.cart-fab svg {
+  width: 24px;     /* крупнее */
+  height: 34px;
+  display: block;
+  color: #111; 
+}
+
+.cart-fab .badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+
+  border-radius: 999px;
+  background: #111;
+  color: #fff;
+
+  font-size: 12px;
+  line-height: 22px;
+  text-align: center;
+}
+
+/* если сверху есть липкий navbar — можно чуть ниже */
+@media (max-width: 600px) {
+  .cart-fab { top: 70px; right: 12px; }
+}
